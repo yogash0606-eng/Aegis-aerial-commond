@@ -1,0 +1,80 @@
+{
+  "scenario_id": "coastal_surge_alpha",
+  "resources": [
+    {
+      "id": "RES-BOAT-01",
+      "name": "Swiftwater Boat Alpha",
+      "type": "rescue_boat",
+      "count": 2,
+      "capacity_people_per_unit": 8,
+      "speed_kmh": 34,
+      "water_capable": true,
+      "road_required": false,
+      "base_facility_id": "FAC-DEPOT-01",
+      "base_name": "Coast Guard Slip B",
+      "base_lat": 29.3132,
+      "base_lon": -94.7918,
+      "supplies": ["life_jackets", "water_rescue_kit", "trauma_pack"]
+    },
+    {
+      "id": "RES-AMB-01",
+      "name": "ALS Ambulance Unit",
+      "type": "ambulance",
+      "count": 3,
+      "capacity_people_per_unit": 2,
+      "speed_kmh": 48,
+      "water_capable": false,
+      "road_required": true,
+      "base_facility_id": "FAC-HOSP-01",
+      "base_name": "UTMB Emergency Trauma",
+      "base_lat": 29.3120,
+      "base_lon": -94.7772,
+      "supplies": ["defibrillator", "iv_fluids", "trauma_pack"]
+    },
+    {
+      "id": "RES-USAR-01",
+      "name": "Urban Search & Rescue Squad",
+      "type": "usar_team",
+      "count": 2,
+      "capacity_people_per_unit": 12,
+      "speed_kmh": 38,
+      "water_capable": false,
+      "road_required": true,
+      "base_facility_id": "FAC-FIRE-01",
+      "base_name": "Fire Station 1 Harbor",
+      "base_lat": 29.3052,
+      "base_lon": -94.7890,
+      "supplies": ["hydraulic_cutters", "acoustic_listening", "shoring_kit"]
+    },
+    {
+      "id": "RES-MED-01",
+      "name": "Mobile Medical Triage Team",
+      "type": "medical_team",
+      "count": 2,
+      "capacity_people_per_unit": 20,
+      "speed_kmh": 40,
+      "water_capable": false,
+      "road_required": true,
+      "base_facility_id": "FAC-HOSP-01",
+      "base_name": "UTMB Emergency Trauma",
+      "base_lat": 29.3120,
+      "base_lon": -94.7772,
+      "supplies": ["triage_tent", "antibiotics", "insulin_cold_chain"]
+    },
+    {
+      "id": "RES-SUP-01",
+      "name": "Heavy Relief Supply Convoy",
+      "type": "supply_truck",
+      "count": 2,
+      "capacity_people_per_unit": 60,
+      "speed_kmh": 35,
+      "water_capable": false,
+      "road_required": true,
+      "base_facility_id": "FAC-SHELTER-02",
+      "base_name": "Mainland Relief Hub",
+      "base_lat": 29.3020,
+      "base_lon": -94.8210,
+      "supplies": ["potable_water_1000L", "mre_rations", "portable_generator"]
+    }
+  ]
+}

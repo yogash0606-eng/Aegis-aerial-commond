@@ -1,0 +1,74 @@
+scenario_id: "coastal_surge_alpha"
+title: "Coastal Surge Alpha — Galveston Harbor Corridor"
+disaster_type: "coastal_flood_cyclone"
+region:
+  name: "Galveston Harbor & Causeway Corridor"
+  center_lat: 29.3013
+  center_lon: -94.7977
+  datum_elev_m: 2.1
+  utm_epsg: "EPSG:32615"
+
+data_paths:
+  osm_roads: "data/sample_coastal_corridor/osm_roads.geo.json"
+  facilities: "data/sample_coastal_corridor/facilities.geo.json"
+  population_grid: "data/sample_coastal_corridor/population_grid.json"
+  resources: "config/resources.json"
+
+uav_flight:
+  uav_id: "AEGIS-UAV-01"
+  seed: 42
+  frame_count: 180
+  fps: 6.0
+  nominal_agl_m: 120.0
+  nominal_off_nadir_deg: 25.0
+  start_time_iso: "2026-11-30T14:15:00.000Z"
+  noise_profile:
+    gnss_sigma_m: 1.5
+    alt_sigma_m: 1.0
+    yaw_sigma_deg: 0.8
+    pitch_sigma_deg: 0.4
+    roll_sigma_deg: 0.4
+
+zones:
+  - id: "Z-01"
+    name: "Harbor District"
+    center_lat: 29.3085
+    center_lon: -94.7945
+    radius_m: 280
+    vulnerability_index: 0.82
+    time_criticality: 0.90
+  - id: "Z-02"
+    name: "Pelican Causeway"
+    center_lat: 29.3045
+    center_lon: -94.8110
+    radius_m: 260
+    vulnerability_index: 0.75
+    time_criticality: 0.95
+  - id: "Z-03"
+    name: "East Beach Estates"
+    center_lat: 29.2950
+    center_lon: -94.7795
+    radius_m: 310
+    vulnerability_index: 0.88
+    time_criticality: 0.85
+  - id: "Z-04"
+    name: "Bayou Industrial Spur"
+    center_lat: 29.2975
+    center_lon: -94.8065
+    radius_m: 250
+    vulnerability_index: 0.45
+    time_criticality: 0.55
+  - id: "Z-05"
+    name: "Medical Quarter"
+    center_lat: 29.3110
+    center_lon: -94.7810
+    radius_m: 240
+    vulnerability_index: 0.92
+    time_criticality: 0.88
+  - id: "Z-06"
+    name: "South Seawall Terrace"
+    center_lat: 29.2885
+    center_lon: -94.7960
+    radius_m: 270
+    vulnerability_index: 0.62
+    time_criticality: 0.60

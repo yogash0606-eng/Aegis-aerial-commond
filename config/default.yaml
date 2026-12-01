@@ -1,0 +1,60 @@
+# Aegis Aerial Command — System Configuration
+system:
+  name: "Aegis Aerial Command"
+  seed: 42
+  offline_mode: true
+  default_scenario: "coastal_surge_alpha"
+
+perception:
+  detector_model: "yolo11s-visdrone-disaster"
+  onnx_opset: 17
+  input_size: [640, 640]
+  confidence_threshold: 0.35
+  iou_nms_threshold: 0.45
+  frame_skip_policy:
+    mode: "adaptive"
+    nominal_stride: 1
+    high_overlap_stride: 2
+    batch_size: 4
+  tracker:
+    algorithm: "bytetrack"
+    track_thresh: 0.45
+    match_thresh: 0.80
+    track_buffer_frames: 30
+    cmc_method: "none" # set to 'ecc' for BoT-SORT camera motion compensation
+
+damage_assessment:
+  taxonomy: ["no_damage", "minor", "major", "destroyed"]
+  pre_post_model: "siamese_unet_xbd_resnet34"
+  flood_segmenter: "floodnet_deeplabv3p"
+
+georeferencing:
+  target_mean_error_m: 10.0
+  default_camera:
+    sensor_id: "uav_eo_4k_downsampled"
+    width_px: 1920
+    height_px: 1080
+    fx: 920.0
+    fy: 920.0
+    cx: 960.0
+    cy: 540.0
+    distortion:
+      k1: -0.042
+      k2: 0.015
+      p1: 0.0005
+      p2: -0.0004
+      k3: 0.0
+  elevation_source: "local_dem_plus_flat_datum"
+
+prioritization_weights:
+  damage_severity: 0.30
+  population_exposure: 0.25
+  vulnerability: 0.20
+  accessibility_penalty: 0.15
+  time_criticality: 0.10
+
+agents:
+  provider: "auto" # 'gemini' | 'deterministic' | 'auto' (uses Gemini when GEMINI_API_KEY is set, else deterministic)
+  gemini_model: "gemini-4-hydrogen"
+  strict_tool_grounding: true
+  require_why_not_explanations: true

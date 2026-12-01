@@ -1,0 +1,6 @@
+{
+  "name": "Aegis Aerial Command",
+  "description": "Agentic AI-Powered Disaster Assessment and Emergency Response System with UAV georeferencing, multi-temporal damage analysis, spatial routing, and explainable resource allocation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,44 @@
+{
+  "xbd": {
+    "description": "xBD / xView2 pre-post satellite building damage (4 classes)",
+    "url": "https://xview2.org/dataset",
+    "license": "CC-BY-NC-SA 4.0 / xView2 Terms",
+    "manual_auth_required": true
+  },
+  "rescuenet": {
+    "description": "RescueNet post-hurricane UAV high-res segmentation & damage",
+    "url": "https://github.com/BinaLab/RescueNet-A-High-Resolution-Post-Disaster-UAV-Dataset",
+    "license": "Academic / Research",
+    "manual_auth_required": false
+  },
+  "floodnet": {
+    "description": "FloodNet UAV flood segmentation & flooded building/road classification",
+    "url": "https://github.com/BinaLab/FloodNet-Supervised_v1.0",
+    "license": "Academic / Research",
+    "manual_auth_required": false
+  },
+  "visdrone": {
+    "description": "VisDrone2019-DET UAV object detection (pedestrians, cars, trucks, buses)",
+    "url": "https://github.com/VisDrone/VisDrone-Dataset",
+    "license": "MIT / VisDrone",
+    "manual_auth_required": false
+  },
+  "uavid": {
+    "description": "UAVid oblique UAV semantic segmentation & urban scenes",
+    "url": "https://uavid.nl/",
+    "license": "CC-BY-NC-SA 4.0",
+    "manual_auth_required": true
+  },
+  "aider": {
+    "description": "AIDER Aerial Image Dataset for Emergency Response (collapsed, flooded, fire)",
+    "url": "https://github.com/kkyrkou/AIDER",
+    "license": "Academic / Research",
+    "manual_auth_required": false
+  },
+  "worldpop_usa_100m": {
+    "description": "WorldPop USA 100m population raster (2020 constrained/unconstrained)",
+    "url": "https://data.worldpop.org/GIS/Population/Global_2000_2020/2020/USA/usa_ppp_2020_100m_Aggregated.tif",
+    "license": "CC-BY 4.0",
+    "manual_auth_required": false
+  }
+}

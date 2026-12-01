@@ -1,0 +1,36 @@
+{
+  "type": "FeatureCollection",
+  "name": "galveston_corridor_facilities_cached",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": "FAC-HOSP-01", "name": "UTMB Emergency Trauma", "facility_type": "hospital", "capacity": 420 },
+      "geometry": { "type": "Point", "coordinates": [-94.7772, 29.3120] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "FAC-HOSP-02", "name": "Bayou Urgent Care", "facility_type": "hospital", "capacity": 95 },
+      "geometry": { "type": "Point", "coordinates": [-94.8050, 29.2990] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "FAC-FIRE-01", "name": "Fire Station 1 Harbor", "facility_type": "fire_station", "capacity": 40 },
+      "geometry": { "type": "Point", "coordinates": [-94.7890, 29.3052] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "FAC-SHELTER-01", "name": "Island Civic Shelter", "facility_type": "shelter", "capacity": 650 },
+      "geometry": { "type": "Point", "coordinates": [-94.7960, 29.2960] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "FAC-SHELTER-02", "name": "Mainland Relief Hub", "facility_type": "shelter", "capacity": 1200 },
+      "geometry": { "type": "Point", "coordinates": [-94.8210, 29.3020] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "FAC-DEPOT-01", "name": "Coast Guard Slip B", "facility_type": "boat_depot", "capacity": 24 },
+      "geometry": { "type": "Point", "coordinates": [-94.7918, 29.3132] }
+    }
+  ]
+}

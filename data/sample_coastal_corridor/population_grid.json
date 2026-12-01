@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "dataset": "SYNTHETIC_WORLDPOP_PROXY",
+    "resolution_m": 100,
+    "crs": "EPSG:4326",
+    "note": "Offline 100m gridded population proxy calibrated to coastal urban block densities; replace with WorldPop 100m GeoTIFF via data/download_datasets.py for production."
+  },
+  "cells": [
+    { "cell_id": "POP-Z01-A", "lat": 29.3088, "lon": -94.7950, "population": 640, "elderly_ratio": 0.24, "source_label": "SYNTHETIC_WORLDPOP_PROXY" },
+    { "cell_id": "POP-Z01-B", "lat": 29.3078, "lon": -94.7938, "population": 520, "elderly_ratio": 0.21, "source_label": "SYNTHETIC_WORLDPOP_PROXY" },
+    { "cell_id": "POP-Z02-A", "lat": 29.3048, "lon": -94.8114, "population": 410, "elderly_ratio": 0.18, "source_label": "SYNTHETIC_WORLDPOP_PROXY" },
+    { "cell_id": "POP-Z02-B", "lat": 29.3039, "lon": -94.8102, "population": 340, "elderly_ratio": 0.19, "source_label": "SYNTHETIC_WORLDPOP_PROXY" },
+    { "cell_id": "POP-Z03-A", "lat": 29.2954, "lon": -94.7798, "population": 780, "elderly_ratio": 0.31, "source_label": "SYNTHETIC_WORLDPOP_PROXY" },
+    { "cell_id": "POP-Z03-B", "lat": 29.2943, "lon": -94.7788, "population": 690, "elderly_ratio": 0.29, "source_label": "SYNTHETIC_WORLDPOP_PROXY" },
+    { "cell_id": "POP-Z04-A", "lat": 29.2977, "lon": -94.8068, "population": 195, "elderly_ratio": 0.11, "source_label": "SYNTHETIC_WORLDPOP_PROXY" },
+    { "cell_id": "POP-Z04-B", "lat": 29.2970, "lon": -94.8056, "population": 145, "elderly_ratio": 0.09, "source_label": "SYNTHETIC_WORLDPOP_PROXY" },
+    { "cell_id": "POP-Z05-A", "lat": 29.3112, "lon": -94.7812, "population": 890, "elderly_ratio": 0.36, "source_label": "SYNTHETIC_WORLDPOP_PROXY" },
+    { "cell_id": "POP-Z05-B", "lat": 29.3104, "lon": -94.7802, "population": 560, "elderly_ratio": 0.33, "source_label": "SYNTHETIC_WORLDPOP_PROXY" },
+    { "cell_id": "POP-Z06-A", "lat": 29.2887, "lon": -94.7962, "population": 430, "elderly_ratio": 0.17, "source_label": "SYNTHETIC_WORLDPOP_PROXY" },
+    { "cell_id": "POP-Z06-B", "lat": 29.2879, "lon": -94.7952, "population": 360, "elderly_ratio": 0.16, "source_label": "SYNTHETIC_WORLDPOP_PROXY" }
+  ]
+}

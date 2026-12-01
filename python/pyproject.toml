@@ -1,0 +1,27 @@
+[project]
+name = "aegis-disaster-ai"
+version = "0.1.0"
+description = "Agentic AI-Powered Disaster Assessment and Emergency Response System"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn>=0.32.0",
+  "pydantic>=2.9.0",
+  "pyyaml>=6.0.2",
+  "numpy>=1.26.4",
+  "opencv-python-headless>=4.10.0",
+  "ultralytics>=8.3.0",
+  "onnxruntime>=1.19.0",
+  "rasterio>=1.4.0",
+  "geopandas>=1.0.1",
+  "shapely>=2.0.6",
+  "pyproj>=3.7.0",
+  "networkx>=3.3",
+  "osmnx>=1.9.4",
+  "ortools>=9.11.4210",
+  "langgraph>=0.2.40",
+  "google-genai>=1.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
